@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>粉红视频_粉红视频在线观看_粉红视频高清影视资源</title>
+<meta name="description" content="粉红视频是一个专注女性向内容的在线视频品牌，提供粉红视频原创短片、剧情微电影与高清影视资源，支持分类筛选与实时搜索。">
+<meta name="keywords" content="粉红视频,粉红视频在线观看,粉红视频高清影视资源,女性向短片,原创微电影">
+<meta name="theme-color" content="#e0447f">
+<meta property="og:title" content="粉红视频 | 专注女性向内容的在线视频品牌">
+<meta property="og:description" content="粉红视频原创短片、剧情微电影与高清影视资源，支持分类筛选与实时搜索。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e0447f;
+  --brand-deep:#a91f5c;
+  --brand-soft:#ffe6ef;
+  --ink:#221a26;
+  --ink-2:#4a4054;
+  --muted:#7b7185;
+  --line:#e9e1ee;
+  --bg:#fbf7fb;
+  --card:#ffffff;
+  --accent:#6c4dd9;
+  --radius:18px;
+  --shadow:0 8px 28px rgba(108,77,217,.10);
+  --shadow-hover:0 16px 40px rgba(224,68,127,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  line-height:1.75;
+  letter-spacing:.01em;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.15rem,.6vw + 1rem,1.5rem);
+  font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(224,68,127,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid #f7cadb;color:var(--brand-deep);
+  font-weight:700;border-radius:12px;padding:.45rem .8rem;cursor:pointer;font-size:.95rem;
+}
+.nav-toggle:hover{background:#ffd6e6}
+.main-nav{width:100%}
+.main-nav ul{
+  list-style:none;display:flex;flex-wrap:wrap;gap:.25rem;
+  margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.header-side{display:flex;align-items:center;gap:.6rem;margin-left:auto}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.92rem;color:var(--ink);
+  width:11.5rem;padding:.3rem 0;min-width:0;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;font-weight:700;
+  border-radius:999px;padding:.35rem .85rem;cursor:pointer;font-size:.88rem;
+}
+.search-box button:hover{background:var(--brand-deep)}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 80% at 85% 10%,rgba(108,77,217,.16),transparent 70%),
+    radial-gradient(50% 70% at 10% 90%,rgba(224,68,127,.18),transparent 70%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;padding:clamp(2rem,5vw,4.2rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(1rem,.5vw + .95rem,1.12rem);color:var(--ink-2);margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:999px;padding:.7rem 1.5rem;font-weight:700;cursor:pointer;
+  border:1px solid transparent;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(224,68,127,.30)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#f3c3d6}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-visual{
+  position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:4/3;background:#efe6f3;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.6rem .9rem;
+  font-size:.85rem;font-weight:700;color:var(--brand-deep);box-shadow:var(--shadow);
+}
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.section-head{max-width:720px;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{margin:0;color:var(--muted)}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* feature cards */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#f0c4d7}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.icon-dot{
+  width:42px;height:42px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-soft),#efe8ff);color:var(--brand-deep);
+  font-weight:800;font-size:1rem;margin-bottom:.6rem;
+}
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:#f0c4d7;color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* program grid */
+.program-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem}
+.program{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;
+}
+.program:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.program.hidden{display:none}
+.program .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#efe6f3}
+.program .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.program:hover .thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(34,26,38,.78);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.program-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.program-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.program-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.program-foot{
+  margin-top:auto;padding-top:.85rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .78rem;font-size:.83rem;font-weight:700;cursor:pointer;
+  transition:all .16s ease;white-space:nowrap;
+}
+.mini-btn:hover{border-color:#f0c4d7;color:var(--brand-deep);background:var(--brand-soft)}
+.mini-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-hint{
+  display:none;padding:1.2rem;border:1px dashed #f0c4d7;border-radius:var(--radius);
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:600;margin-top:1rem;
+}
+.empty-hint.show{display:block}
+/* about / split */
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:5/4;background:#efe6f3}
+.split figure img{width:100%;height:100%;object-fit:cover}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .9rem}
+.split p{margin:0 0 1rem;color:var(--ink-2)}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.9rem;margin-top:1.4rem}
+.stat{background:var(--brand-soft);border-radius:14px;padding:.9rem 1rem;border:1px solid #f7d3e1}
+.stat strong{display:block;font-size:1.3rem;color:var(--brand-deep);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.15rem .95rem;box-shadow:var(--shadow);transition:border-color .18s ease;
+}
+details[open]{border-color:#f0c4d7}
+summary{
+  cursor:pointer;font-weight:700;padding:.95rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto;transition:transform .2s ease}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.contact-card h3{margin:0 0 .4rem;font-size:1rem}
+.contact-card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+/* footer */
+.site-footer{background:#241b2b;color:#e9e0f2;padding:clamp(2rem,5vw,3rem) 0 1.2rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{margin:0 0 .7rem;font-size:.95rem;color:#fff;letter-spacing:.05em}
+.site-footer p{color:#c2b6d1;font-size:.9rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#d8cbe6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#a99cbb;
+}
+/* toast + back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#241b2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;font-weight:800;cursor:pointer;
+  box-shadow:0 10px 24px rgba(224,68,127,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .2s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+/* -------- responsive -------- */
+@media (max-width:1024px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none}
+  .main-nav.open{display:block;padding-top:.4rem}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .9rem;border-radius:12px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;aspect-ratio:16/9}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1;aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:9rem}
+}
+@media (max-width:768px){
+  .header-inner{gap:.6rem}
+  .header-side{width:100%;margin-left:0;order:3}
+  .search-box{width:100%}
+  .search-box input{width:100%;flex:1}
+  .program-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+@media (max-width:520px){
+  .program-grid{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="粉红视频 首页">
+      <span class="logo-mark" aria-hidden="true">粉</span>
+      <span>粉红视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#feature">品牌主张</a></li>
+        <li><a href="#programs">内容片场</a></li>
+        <li><a href="#about">关于粉红视频</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <div class="header-side">
+      <div class="search-box" role="search">
+        <label class="skip" for="siteSearch">搜索片单</label>
+        <input id="siteSearch" type="search" placeholder="搜索片单：都市、治愈、纪录…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">女性向 · 原创短片 · 高清片库</span>
+        <h1>粉红视频，把<em>温柔的故事</em>拍给你看</h1>
+        <p class="lead">
+          粉红视频是一个专注女性向内容的在线视频品牌。我们以都市轻喜剧、治愈日常、纪实人物与微电影为主要脉络，
+          用更细腻的镜头语言记录普通人的高光片段。打开粉红视频，你可以按题材筛选片单，也可以用关键词直接找到想看的作品。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#about">了解创作团队</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70"
+             alt="粉红视频摄影棚内景，暖色灯光下正在进行女性向短片拍摄" width="1200" height="900" loading="eager">
+        <span class="hero-badge">本季更新 · 18 部原创片单</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="feature-title">粉红视频的三个内容主张</h2>
+        <p>我们把选片标准写进每一条制作流程，让观众点开之前就能大致知道会看到什么。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">01</div>
+          <h3>真实人物优先</h3>
+          <p>粉红视频的每部作品都有可以追溯的原型与创作手记，我们在拍摄前完成走访与访谈，尽量让人物立得住、情绪来得自然。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">02</div>
+          <h3>轻量叙事节奏</h3>
+          <p>单集 8 至 22 分钟，适合通勤与睡前观看。粉红视频偏向把镜头留给细节，不用密集反转填满每一分钟。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">03</div>
+          <h3>清晰的分类体系</h3>
+          <p>都市、治愈、纪实、剧情四类标签贯穿整个片库，配合站内搜索与收藏功能，帮助观众在粉红视频快速锁定想看的方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="programs" aria-labelledby="programs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="programs-title">粉红视频内容片场</h2>
+        <p>按题材筛选片单，或输入关键词搜索。点击卡片上的按钮可以为作品点赞、收藏，页面会即时反馈你的操作。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按题材筛选片单">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="chip" type="button" data-filter="治愈" aria-pressed="false">治愈</button>
+        <button class="chip" type="button" data-filter="纪实" aria-pressed="false">纪实</button>
+        <button class="chip" type="button" data-filter="剧情" aria-pressed="false">剧情</button>
+      </div>
+
+      <div class="program-grid" id="programGrid">
+        <article class="program" data-tags="都市" data-keywords="都市 职场 女性 短片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70"
+                 alt="粉红视频《晚八点的地铁站》剧照，都市夜晚站台中的女主角" width="800" height="500" loading="lazy">
+            <span class="tag">都市</span>
+          </div>
+          <div class="program-body">
+            <h3>晚八点的地铁站</h3>
+            <p>加班结束的广告策划师在站台遇见十年前的室友，几句寒暄重新连接了两种截然不同的生活轨迹。</p>
+            <div class="meta"><span>16 分钟</span><span>12 集</span><span>2026 秋冬</span></div>
+            <div class="program-foot">
+              <button class="mini-btn like" type="button" data-count="2140">赞 2140</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tags="治愈" data-keywords="治愈 手作 日常 慢生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70"
+                 alt="粉红视频《檐下的一天》剧照，窗边木桌与手作材料" width="800" height="500" loading="lazy">
+            <span class="tag">治愈</span>
+          </div>
+          <div class="program-body">
+            <h3>檐下的一天</h3>
+            <p>老城区的木工坊重新开张，三位女性用一整个雨季修复旧家具，也一点点修补了自己生活里的缺口。</p>
+            <div class="meta"><span>21 分钟</span><span>8 集</span><span>2026 春夏</span></div>
+            <div class="program-foot">
+              <button class="mini-btn like" type="button" data-count="1876">赞 1876</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tags="纪实" data-keywords="纪实 人物 访谈 城市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=800&q=70"
+                 alt="粉红视频《她们的凌晨四点》纪实剧照，清晨街道上的早餐摊" width="800" height="500" loading="lazy">
+            <span class="tag">纪实</span>
+          </div>
+          <div class="program-body">
+            <h3>她们的凌晨四点</h3>
+            <p>跟着十二位女性度过城市最安静的时刻：早餐摊、夜班前台、环卫车和中转仓，记录不为人知的日常秩序。</p>
+            <div class="meta"><span>14 分钟</span><span>10 集</span><span>2026 秋季</span></div>
+            <div class="program-foot">
+              <button class="mini-btn like" type="button" data-count="1520">赞 1520</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tags="剧情" data-keywords="剧情 微电影 青春 回忆">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=800&q=70"
+                 alt="粉红视频《十月的信》微电影剧照，黄昏海边的少女背影" width="800" height="500" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="program-body">
+            <h3>十月的信</h3>
+            <p>高中同学录里夹着一封没寄出的信，十年后它在一场婚礼上被打开，四个人的青春重新回到那年秋天。</p>
+            <div class="meta"><span>19 分钟</span><span>4 集</span><span>2026 秋季</span></div>
+            <div class="program-foot">
+              <button class="mini-btn like" type="button" data-count="2310">赞 2310</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tags="都市" data-keywords="都市 咖啡 职场 相遇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=70"
+                 alt="粉红视频《第76号咖啡》剧照，午后咖啡馆吧台" width="800" height="500" loading="lazy">
+            <span class="tag">都市</span>
+          </div>
+          <div class="program-body">
+            <h3>第76号咖啡</h3>
+            <p>写字楼底商的小店只做一杯招牌，熟客们把秘密写在杯套上，店员用二十四个清晨拼出一段城市群像。</p>
+            <div class="meta"><span>12 分钟</span><span>12 集</span><span>2026 夏季</span></div>
+            <div class="program-foot">
+              <button class="mini-btn like" type="button" data-count="1298">赞 1298</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tags="治愈" data-keywords="治愈 宠物 家庭 日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=800&q=70"
+                 alt="粉红视频《它记得回家的路》剧照，窗台上安静的猫" width="800" height="500" loading="lazy">
+            <span class="tag">治愈</span>
+          </div>
+          <div class="program-body">
+            <h3>它记得回家的路</h3>
+            <p>一只被领养的猫在搬家中走失，让两个原本生疏的邻居成为朋友，也让人重新丈量「家」的距离。</p>
+            <div class="meta"><span>15 分钟</span><span>6 集</span><span>2026 冬季</span></div>
+            <div class="program-foot">
+              <button class="mini-btn like" type="button" data-count="1750">赞 1750</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tags="纪实" data-keywords="纪实 舞蹈 训练 舞台">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="粉红视频《排练厅的第三面镜子》纪实剧照，排练厅中的舞者" width="800" height="500" loading="lazy">
+            <span class="tag">纪实</span>
+          </div>
+          <div class="program-body">
+            <h3>排练厅的第三面镜子</h3>
+            <p>一支业余现代舞团准备年度汇演，从体能训练到第一次登台，镜头记录了她们如何与自己的身体和解。</p>
+            <div class="meta"><span>18 分钟</span><span>9 集</span><span>2026 春季</span></div>
+            <div class="program-foot">
+              <button class="mini-btn like" type="button" data-count="1412">赞 1412</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program" data-tags="剧情" data-keywords="剧情 复古 悬疑 情感">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70"
+                 alt="粉红视频《晴天要备份》剧照，复古桌面上的笔记本与照片" width="800" height="500" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="program-body">
+            <h3>晴天要备份</h3>
+            <p>摄影师整理硬盘时发现一张被反复修改的照片，顺着元数据一路回溯，找到一段被时间误读的旧事。</p>
+            <div class="meta"><span>20 分钟</span><span>5 集</span><span>2026 秋冬</span></div>
+            <div class="program-foot">
+              <button class="mini-btn like" type="button" data-count="1622">赞 1622</button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配到片单。换一个题材或关键词试试，例如「都市」「治愈」「纪录」。</p>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70"
+             alt="粉红视频创作团队在剪辑室讨论素材，屏幕上是短片分镜" width="900" height="720" loading="lazy">
+      </figure>
+      <div>
+        <h2 id="about-title">关于粉红视频</h2>
+        <p>
+          粉红视频成立于 2019 年，最初只是一个由三位女性导演共同维护的小型短片计划。七年间，我们形成了「先访谈、再写本、后开拍」的稳定流程，
+          也积累了覆盖城市生活、家庭关系、职业成长等题材的原创片库。粉红视频坚持每部作品都留下创作手记，观众可以在看完之后继续了解镜头的来处。
+        </p>
+        <p>
+          在制作之外，粉红视频也开始与地方文旅、独立书店、手作品牌合作，把影像带到线下空间。当一部短片被讨论、被转述、被带进真实生活时，
+          它才算真正完成。这也是我们做粉红视频的初衷：让内容不只是被播放，而是被记住。
+        </p>
+        <div class="stat-row">
+          <div class="stat"><strong>460+</strong><span>累计原创片单</span></div>
+          <div class="stat"><strong>18</strong><span>本季更新作品</span></div>
+          <div class="stat"><strong>7 年</strong><span>持续创作时间</span></div>
+          <div class="stat"><strong>24 h</strong><span>合作反馈响应</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">关于粉红视频的常见问题</h2>
+        <p>我们把观众与合作方问得最多的问题集中在这里，点击展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>粉红视频的内容适合哪些观众？</summary>
+          <p>粉红视频以女性向叙事为主，但不以性别划分观众。都市、治愈、纪实、剧情四类题材都尽量保持温和的表达，适合喜欢人物细节与生活质感的观众。</p>
+        </details>
+        <details>
+          <summary>如何快速找到想看的片单？</summary>
+          <p>可以使用页面顶部的搜索框，输入题材或关键词；也可以点击内容片场上方的标签按钮进行筛选。筛选和搜索可以叠加使用，结果会即时刷新。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏会保存吗？</summary>
+          <p>点赞与收藏是本地状态反馈，用于记录你在本次浏览中的偏好。点击后按钮颜色会变化，方便你对比不同作品的热度。</p>
+        </details>
+        <details>
+          <summary>粉红视频接受创作者投稿吗？</summary>
+          <p>接受。我们优先考虑时长 8 至 25 分钟、具备明确人物线索的短片方案。可以通过下方合作联系里的邮箱提交项目简介与大纲。</p>
+        </details>
+        <details>
+          <summary>粉红视频的内容多久更新一次？</summary>
+          <p>常规节奏为每月上线 2 至 3 部新片，每季度集中更新一次专题片单。本季计划更新 18 部原创作品，覆盖四类题材。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contact-title">与粉红视频合作</h2>
+        <p>无论是内容共创、线下放映还是品牌联合短片，我们都愿意从一次具体的对话开始。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>内容投稿</h3>
+          <p>提交方案简介与预告片段，我们会在 3 个工作日内给出方向性反馈。</p>
+        </div>
+        <div class="contact-card">
+          <h3>品牌共创</h3>
+          <p>围绕真实人物与生活场景设计短片内容，支持从策划到发布的完整执行。</p>
+        </div>
+        <div class="contact-card">
+          <h3>线下放映</h3>
+          <p>提供精选片单的线下放映与映后交流，可结合书店、咖啡馆等空间落地。</p>
+        </div>
+        <div class="contact-card">
+          <h3>媒体与授权</h3>
+          <p>关于素材引用、二次创作授权与采访邀约，欢迎通过官方邮箱取得联系。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem">
+        <button class="btn btn-primary" type="button" id="copyLink">复制本站链接</button>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>粉红视频</h4>
+        <p>专注女性向内容的在线视频品牌，持续记录普通人的高光片段与真实生活秩序。</p>
+        <p>关键词：粉红视频 · 女性向短片 · 治愈日常影像</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#feature">品牌主张</a></li>
+          <li><a href="#programs">内容片场</a></li>
+          <li><a href="#about">关于粉红视频</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>栏目方向</h4>
+        <ul>
+          <li><a href="#programs">都市短剧</a></li>
+          <li><a href="#programs">治愈日常</a></li>
+          <li><a href="#programs">人物纪实</a></li>
+          <li><a href="#programs">原创剧情</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 粉红视频 · 保留所有权利</span>
+      <span>内容持续更新中，最近更新：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.program'));
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = card.getAttribute('data-keywords') || '';
+      var text = (card.textContent + ' ' + kw).toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      if(tagOk && qOk){
+        card.classList.remove('hidden');
+        shown++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    emptyHint.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if((searchInput.value || '').trim()){
+      toast('已按“' + searchInput.value.trim() + '”筛选粉红视频片单');
+    } else {
+      toast('请输入关键词，例如“都市”或“治愈”');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + (liked ? base + 1 : base);
+      toast(liked ? '已为这部粉红视频作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入你的粉红视频片单收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 + 当前导航高亮 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  if('IntersectionObserver' in window){
+    var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+    var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + en.target.id){
+              a.setAttribute('aria-current','true');
+            } else {
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.fenhongshipin.example/#website",
+      "name": "粉红视频",
+      "url": "https://www.fenhongshipin.example/",
+      "inLanguage": "zh-CN",
+      "description": "粉红视频是一个专注女性向内容的在线视频品牌，提供原创短片、剧情微电影与高清影视资源。"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.fenhongshipin.example/#brand",
+      "name": "粉红视频",
+      "alternateName": ["粉红视频在线观看", "粉红视频高清影视资源"],
+      "url": "https://www.fenhongshipin.example/",
+      "slogan": "把温柔的故事拍给你看",
+      "foundingDate": "2019"
+    }
+  ]
+}
+</script>
+</body>
+</html>
