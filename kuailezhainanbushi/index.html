@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快乐宅男_居家生活方式_宅家也快乐</title>
+<meta name="description" content="快乐宅男生活方式指南，分享居家娱乐、宅家好物、独处时光与舒适空间打造，帮助每一位快乐宅男把家过成理想的小世界。">
+<meta name="keywords" content="快乐宅男,居家生活方式,宅家好物,独处时光,舒适空间">
+<meta property="og:title" content="快乐宅男_居家生活方式_宅家也快乐">
+<meta property="og:description" content="快乐宅男生活方式指南，分享居家娱乐、宅家好物、独处时光与舒适空间打造。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-dark:#2b44a8;
+  --accent:#12b886;
+  --ink:#1f2430;
+  --ink-soft:#4d5668;
+  --line:#e2e6f0;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1160px;margin:0 auto;padding:.75rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.site-nav ul{display:flex;gap:1.4rem;align-items:center;font-size:.95rem}
+.site-nav a{color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none}
+.site-nav a.active{color:var(--brand);border-color:var(--brand);font-weight:600}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(18,184,134,.20),transparent 60%),
+    radial-gradient(700px 380px at 8% 0%,rgba(59,91,219,.18),transparent 60%),
+    linear-gradient(180deg,#eef2ff,#f4f6fc);
+  padding:4.2rem 1.25rem 3.4rem;
+}
+.hero-inner{
+  max-width:1160px;margin:0 auto;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.25;font-weight:800;
+  letter-spacing:-.01em;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero p{color:var(--ink-soft);font-size:1.05rem;max-width:38rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(59,91,219,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* ===== Section base ===== */
+.section{padding:3.6rem 1.25rem}
+.container{max-width:1160px;margin:0 auto}
+.section-head{margin-bottom:2rem;max-width:44rem}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);font-weight:800;margin-bottom:.6rem}
+.section-head p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:#e8ecfd;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* ===== Filter ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;
+}
+.filter-bar input{
+  flex:1 1 240px;max-width:340px;padding:.6rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.92rem;background:#fff;color:var(--ink);
+}
+.filter-bar input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,91,219,.15)}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.86rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{color:var(--ink-soft);font-size:.95rem;padding:1rem 0;display:none}
+
+/* ===== Cards grid ===== */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(31,36,48,.05);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card:focus-within{box-shadow:0 0 0 3px rgba(59,91,219,.25)}
+.card-thumb{aspect-ratio:16/10;overflow:hidden;background:#eef1f8}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--accent);
+  background:#e3f7f1;padding:.16rem .6rem;border-radius:999px;
+}
+.card h3{font-size:1.06rem;font-weight:700;line-height:1.45}
+.card p{color:var(--ink-soft);font-size:.9rem;flex:1}
+.card-actions{
+  display:flex;align-items:center;gap:.6rem;margin-top:.4rem;
+  border-top:1px dashed var(--line);padding-top:.7rem;
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;
+  color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.liked{background:#ffe8ef;border-color:#ff7aa2;color:#d6336c}
+.act-btn.saved{background:#e8f7f1;border-color:var(--accent);color:#0b8a63}
+
+/* ===== Highlights ===== */
+.highlights{
+  display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+.hi-item{
+  background:linear-gradient(180deg,#fff,#fbfcff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem 1.2rem;transition:.25s;
+}
+.hi-item:hover{border-color:var(--brand);transform:translateY(-4px)}
+.hi-item .num{font-size:1.8rem;font-weight:800;color:var(--brand);line-height:1}
+.hi-item h3{font-size:1.02rem;margin:.5rem 0 .35rem;font-weight:700}
+.hi-item p{color:var(--ink-soft);font-size:.88rem}
+
+/* ===== Story / two column ===== */
+.story{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+}
+.story-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.story-img img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.story-text h2{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800;margin-bottom:.9rem}
+.story-text p{color:var(--ink-soft);margin-bottom:.9rem}
+.story-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.story-tags span{
+  font-size:.82rem;background:#eef2ff;color:var(--brand);padding:.28rem .75rem;border-radius:999px;font-weight:600;
+}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .icon{transition:transform .25s;color:var(--brand);font-weight:700}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  color:var(--ink-soft);font-size:.93rem;padding:0 1.15rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* ===== Newsletter / CTA ===== */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#5b7cfa 60%,var(--accent));
+  border-radius:24px;padding:2.6rem 1.8rem;color:#fff;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.35rem,2.6vw,1.8rem);font-weight:800;margin-bottom:.6rem}
+.cta p{opacity:.92;max-width:38rem;margin:0 auto 1.4rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
+.cta-form input{
+  flex:1 1 260px;max-width:340px;padding:.7rem 1rem;border-radius:999px;border:none;
+  font-size:.95rem;font-family:inherit;
+}
+.cta-form input:focus{outline:2px solid #fff}
+.cta-form button{
+  padding:.7rem 1.6rem;border-radius:999px;border:none;cursor:pointer;
+  background:#12224d;color:#fff;font-weight:700;font-size:.95rem;font-family:inherit;transition:.2s;
+}
+.cta-form button:hover{background:#0b1735;transform:translateY(-2px)}
+.cta-note{font-size:.82rem;opacity:.85;margin-top:.8rem}
+
+/* ===== Footer ===== */
+.site-footer{background:#1a1f2e;color:#c8d0e0;padding:2.8rem 1.25rem 1.6rem;margin-top:2rem}
+.footer-inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1160px;margin:1.8rem auto 0;padding-top:1.2rem;border-top:1px solid #2c3448;
+  font-size:.82rem;color:#8f9ab2;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+
+/* ===== Toast & Back to top ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#1f2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:200;transition:transform .32s ease;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(59,91,219,.4);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1}
+  .story{grid-template-columns:1fr;gap:1.6rem}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:340px;box-shadow:var(--shadow)}
+  .site-nav ul{flex-direction:column;align-items:flex-start;gap:0;padding:.4rem 1.25rem 1rem}
+  .site-nav li{width:100%;border-bottom:1px solid var(--line)}
+  .site-nav li:last-child{border-bottom:none}
+  .site-nav a{display:block;padding:.75rem 0}
+  .hero{padding:2.6rem 1.25rem 2.4rem}
+  .section{padding:2.6rem 1.25rem}
+  .footer-inner{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .header-inner{padding:.6rem .9rem}
+  .logo{font-size:1.12rem}
+  .btn{padding:.6rem 1.1rem;font-size:.9rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"快乐宅男",
+  "url":"https://www.kuailezhainan.example/",
+  "description":"快乐宅男生活方式指南，分享居家娱乐、宅家好物、独处时光与舒适空间打造。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.kuailezhainan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"快乐宅男",
+  "url":"https://www.kuailezhainan.example/",
+  "foundingDate":"2019-03-18",
+  "description":"面向都市青年的居家生活方式内容品牌，聚焦快乐宅男的独处时光与空间美学。"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="快乐宅男首页">
+      <span class="logo-mark" aria-hidden="true">宅</span>
+      快乐宅男
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#life">宅生活</a></li>
+        <li><a href="#goods">宅家好物</a></li>
+        <li><a href="#space">空间改造</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">快乐宅男，不是躲在房间里，而是<span>把日子过成自己喜欢的样子</span></h1>
+        <p>不必迎合热闹，也不必远离人群。快乐宅男的生活方式，是把居家娱乐、独处时光与舒适空间经营得有声有色——一盏灯、一局游戏、一顿亲手做的饭，都是值得认真对待的日常。</p>
+        <div class="hero-actions">
+          <a href="#life" class="btn btn-primary">探索宅生活</a>
+          <a href="#goods" class="btn btn-ghost">查看宅家好物</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=900&q=70" alt="快乐宅男在温暖灯光下的居家阅读角落" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 亮点 -->
+  <section class="section" id="life" aria-labelledby="lifeTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">快乐宅男的日常</span>
+        <h2 id="lifeTitle">宅，是一种被低估的生活能力</h2>
+        <p>真正过得好的快乐宅男，往往也是生活管理的高手。他们清楚什么让自己放松、什么让自己成长，并把房间变成一个小而完整的宇宙。</p>
+      </div>
+      <div class="highlights">
+        <article class="hi-item">
+          <div class="num">01</div>
+          <h3>独处不等于孤单</h3>
+          <p>安静的空间让注意力回流到自己身上。阅读、写点东西、听一张完整专辑，都是快乐宅男和自己相处的方式。</p>
+        </article>
+        <article class="hi-item">
+          <div class="num">02</div>
+          <h3>居家娱乐的仪式感</h3>
+          <p>一块屏幕、一副好耳机、一束氛围灯，快乐宅男把娱乐安排得妥帖：开黑、追番、看比赛，都有自己的节奏。</p>
+        </article>
+        <article class="hi-item">
+          <div class="num">03</div>
+          <h3>空间按自己的习惯生长</h3>
+          <p>桌面留白、动线清晰、收纳顺手。快乐宅男不追求样板间，而是让每个角落都为自己的使用习惯服务。</p>
+        </article>
+        <article class="hi-item">
+          <div class="num">04</div>
+          <h3>把兴趣做成日常</h3>
+          <p>手办墙、模型柜、咖啡角、小绿植。快乐宅男愿意为喜欢的东西腾出位置，让兴趣成为看得见的陪伴。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 好物筛选 -->
+  <section class="section" id="goods" aria-labelledby="goodsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">宅家好物</span>
+        <h2 id="goodsTitle">快乐宅男的这份清单，越住越舒服</h2>
+        <p>从桌面到沙发，从灯光到收纳，这里的每一件都经过日常验证。用搜索框或标签筛选，找到适合当下生活阶段的那一件。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索好物名称或关键词，如：灯、耳机、收纳" aria-label="搜索宅家好物">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="light" type="button">灯光氛围</button>
+        <button class="chip" data-filter="audio" type="button">音频装备</button>
+        <button class="chip" data-filter="desk" type="button">桌面效率</button>
+        <button class="chip" data-filter="store" type="button">收纳整理</button>
+      </div>
+
+      <div class="grid" id="goodsGrid">
+        <article class="card" data-cat="light" data-keywords="台灯 氛围灯 暖光 阅读">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=70" alt="快乐宅男桌面上的暖光氛围台灯" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">灯光氛围</span>
+            <h3>可调色温氛围台灯</h3>
+            <p>冷暖无极调节，夜间看片不刺眼，阅读时又足够明亮。它是快乐宅男深夜书房最稳的一块光。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-label="点赞">♥ <span>128</span></button>
+              <button class="act-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="audio" data-keywords="耳机 降噪 音乐 游戏">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=70" alt="快乐宅男使用的头戴式降噪耳机" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">音频装备</span>
+            <h3>头戴式主动降噪耳机</h3>
+            <p>隔绝窗外杂音，把注意力还给游戏与音乐。长时间佩戴也不压头，是居家沉浸体验的关键一环。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-label="点赞">♥ <span>96</span></button>
+              <button class="act-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="desk" data-keywords="显示器支架 桌面 效率 人体工学">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=70" alt="快乐宅男的整洁桌面与显示器支架" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">桌面效率</span>
+            <h3>显示器悬臂支架</h3>
+            <p>抬高屏幕、清空桌面，护颈也护眼。快乐宅男想要长时间宅着还能保持状态，这块底板很值得先换。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-label="点赞">♥ <span>74</span></button>
+              <button class="act-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="store" data-keywords="收纳 抽屉 整理 杂物">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=70" alt="快乐宅男的模块化桌面收纳盒" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">收纳整理</span>
+            <h3>模块化桌面收纳盒</h3>
+            <p>线材、手柄、小工具各归其位。快乐宅男的空间秩序感，往往就从抽屉打开那一刻开始。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-label="点赞">♥ <span>61</span></button>
+              <button class="act-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light" data-keywords="灯带 边角 氛围 柔和">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=70" alt="快乐宅男客厅角落的柔和灯带氛围照明" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">灯光氛围</span>
+            <h3>无频闪灯带套装</h3>
+            <p>沿书桌背面与电视柜布置，夜里只留一线暖光。快乐宅男的家，氛围常常是灯说了算。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-label="点赞">♥ <span>153</span></button>
+              <button class="act-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="audio" data-keywords="音箱 蓝牙 桌面 低音">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=700&q=70" alt="快乐宅男房间里的木质蓝牙桌面音箱" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">音频装备</span>
+            <h3>木质桌面蓝牙音箱</h3>
+            <p>低频扎实、人声温润，做饭时放一张歌单，房间立刻有了生气。快乐宅男的治愈，常常只差一首歌。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-label="点赞">♥ <span>88</span></button>
+              <button class="act-btn save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的好物，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- 空间改造 -->
+  <section class="section" id="space" aria-labelledby="spaceTitle">
+    <div class="container">
+      <div class="story">
+        <figure class="story-img">
+          <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=900&q=70" alt="快乐宅男重新布置后的舒适居家客厅空间" loading="lazy">
+        </figure>
+        <div class="story-text">
+          <span class="eyebrow">空间改造</span>
+          <h2 id="spaceTitle">一个人住，也值得认真布置</h2>
+          <p>快乐宅男的空间不需要很大，但要有明确分区：工作区、娱乐区、休息区各自安放，白天和夜晚的状态就不会互相打扰。</p>
+          <p>把常用物品放在伸手可及的位置，把噪音源和不常用设备挪到视线之外。灯光分层、线材收边、软硬材质交错，这些细节决定了宅在家里的舒适度。</p>
+          <p>许多快乐宅男发现，房间整理好的那一天，作息也随之规律了。环境是最安静的管理者。</p>
+          <div class="story-tags">
+            <span>分区动线</span>
+            <span>灯光分层</span>
+            <span>线材隐藏</span>
+            <span>软装搭配</span>
+            <span>静音环境</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于快乐宅男的那些疑问</h2>
+        <p>点击问题即可展开查看，内容围绕宅家生活的实际困扰整理。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">快乐宅男长期在家，怎么避免状态下滑？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">给每天设三个固定锚点：起床后拉开窗帘、午后出门走二十分钟、晚上关灯前读几页书。快乐宅男的自律不需要宏大计划，几个稳定的小动作就能撑住节奏。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小户型怎么布置出宅家娱乐区？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">优先解决视线高度和动线：屏幕与视线齐平，座椅留出伸展空间，线材全部贴墙收边。快乐宅男的娱乐区可以只有两三平方米，但一定要独立成块。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">独处时间长了，社交会变少吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">不会，前提是保留主动连接的渠道。快乐宅男更擅长把社交放到合适的时机：线上组队、周末小聚、兴趣社群。少而稳的关系，比热闹的消耗更持久。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">宅家好物应该先买什么？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">按使用时长排序：椅子、灯光、桌面支架。快乐宅男每天接触最多的物件，最先带来体验升级，装饰性的东西可以慢慢添。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="joinTitle">加入快乐宅男，一起把家过好</h2>
+        <p>每周一封邮件，分享居家娱乐灵感、空间整理小技巧与真实好物体验。没有打扰，随时可退。</p>
+        <form class="cta-form" id="joinForm">
+          <input type="email" id="joinEmail" placeholder="留下你的邮箱" aria-label="邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+        <p class="cta-note">我们只发送与宅家生活相关的内容，欢迎随时取消订阅。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>快乐宅男</h3>
+      <p>一个专注居家生活方式的内容品牌，陪伴每一位快乐宅男经营独处时光、打造舒适空间，让宅家也成为一种被认真对待的选择。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#life">宅生活</a></li>
+        <li><a href="#goods">宅家好物</a></li>
+        <li><a href="#space">空间改造</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li>投稿邮箱：hello@kuailezhainan.example</li>
+        <li>商务合作：business@kuailezhainan.example</li>
+        <li>更新日期：2026年12月24日</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 快乐宅男 版权所有</span>
+    <span>内容仅作生活方式参考，请按实际条件调整。</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#goodsGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('已为这件快乐宅男好物点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.innerHTML = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.innerHTML = '★ 已收藏';
+        showToast('已加入你的快乐宅男清单');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('joinEmail');
+    if(!email.value || email.value.indexOf('@') < 1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，欢迎成为快乐宅男的一员');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.site-nav a');
+  var sections = ['top','life','goods','space','faq','join'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var currentId = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
